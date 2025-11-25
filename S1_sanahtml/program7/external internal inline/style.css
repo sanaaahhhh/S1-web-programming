@@ -1,0 +1,40 @@
+body{
+  }
+h1{
+    }
+p{
+color:#FBF3D1;
+font-family:sans-serif;
+font-style:italic;
+}
+ol{
+	color:#FFE1AF;
+}
+h3{
+	color:#4C763B;
+}
+li{
+	color:#FBF3D1;
+}
+table {
+border-collapse: collapse;
+width: 50%;
+justify-content:center;
+ margin-left: auto;
+ margin-right: auto;
+}
+th, td {
+border: 1px solid #ddd;
+padding: 8px;
+text-align: left;
+color:#4C763B
+}
+th {
+background-color: #4C763B;
+color: #FBF3D1
+}
+tr:nth-child(even) {
+color:black;
+}
+tr:hover {
+background-color: black;
